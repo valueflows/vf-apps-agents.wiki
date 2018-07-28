@@ -28,8 +28,8 @@ But if an environment cannot provide these minimum features, at least to some de
 * An agent should be able to join with other agents and create organizations.
    * The governance of such organizations should be determined by agreements among the agents, by whatever methods of making agreements they agree on. (Another circular definition. For more details, see [Greg Cassel's Agreement-based Governance framework](https://docs.google.com/document/d/1c_xWEIay-2jyJ3Rqb6OgTxoZBJfjNW4d6w6ukXyeJk4/edit?usp=sharing).)
 * An organizational agent can also choose what software it wants to use, which may constrain the choices of the individual agents who have chosen to belong to the organization. In other words, to act within this organization, you must use software that is blessed by the organization, sorry about that. But presumably you had a choice to belong to the organization in the first place, and also to influence its rules, including choices of software.
-* An individual agent operates from its own software agent when it interacts with other agents. For example, if you report on some work or make some other contribution to an organization, you do it from your agent space, not the organization's space.
-* On the other hand, if you am acting for an organization, you operate from the organization's agent-space.
+* An individual agent operates from its own software agent when it interacts with other agents. For example, if you report on some work or make some other contribution to an organization, you do it from your agent-app, not the organization's app.
+* On the other hand, if you are acting for an organization, you operate from the organization's agent-app.
 
 The organization-forming features are required because:
 
