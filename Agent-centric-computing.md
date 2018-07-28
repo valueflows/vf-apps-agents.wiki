@@ -1,4 +1,4 @@
-We first heard this name from [Holochain](https://medium.com/holochain/holochain-reinventing-applications-d2ac1e4f25ef), but we have been working on the idea since the beginning of the valueflows project.
+We first heard this phrase from [Holochain](https://medium.com/holochain/holochain-reinventing-applications-d2ac1e4f25ef), but we have been working on the idea since the beginning of the valueflows project.
 
 ## Somewhat circular definitions
 
