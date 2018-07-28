@@ -4,7 +4,7 @@ We first heard this phrase from [Holochain](https://medium.com/holochain/holocha
 
 Agent: one who has agency.
 
-[Agency](https://en.wikipedia.org/wiki/Agency_(sociology)): "In social science, agency is the capacity of individuals to act independently and to make their own free choices." And as the linked article says, agency is never absolute: it is always constrained by its environment and history as well as its own capabilities. Like, you may want to jump off the roof and flap your arms and fly, but good luck if you try that. And as we shall see below, the degree of agency supported by various computing environments varies.
+[Agency](https://en.wikipedia.org/wiki/Agency_(sociology)): "In social science, agency is the capacity of individuals to act independently and to make their own free choices." And as the linked article says, agency is never absolute: it is always constrained by its environment and history as well as its own capabilities. Like, you may want to jump off the roof and flap your arms and fly, but good luck if you try that. And the degree of agency supported by various computing environments varies.
 
 An agent can be either an individual person or an organization. For an organization to have agency, some individual person needs to be authorized to execute its agency, by whatever means the organization uses to do such authorization.
 
