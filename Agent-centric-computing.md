@@ -14,7 +14,7 @@ As artificial agents gain the ability to program themselves, assigning responsib
 
 ## Minimum requirements for agent-centric software
 
-Main requirements are about data and operational control. Data control means your data belongs to you and you can control what happens to it. Operational control is more difficult to define precisely. Metaphorically it is like who has the driver's seat. When you are acting for yourself as an agent, you should always be operating from a computing environment that you control.
+The main requirements are about data and operational control. Data control means your data belongs to you and you can control what happens to it. Operational control is more difficult to define precisely. Metaphorically it is like who has the driver's seat and whose vehicle is it. When you are acting for yourself as an agent, you should always be operating from a computing environment that you control.
 
 As stated above and below, there is no absolute control. You could have a large degree of control even in an environment that is hosted by somebody else.
 
